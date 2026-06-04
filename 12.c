@@ -489,7 +489,7 @@ void createDefaultAdmin(AccountList* accounts)
 
     addAccountItem(accounts, admin);
 
-    printf("Создан администратор по умолчанию: login = admin, password = admin\n");
+    printf("Создан администратор по умолчанию\n");
 }
 
 /* Авторизация пользователя */
